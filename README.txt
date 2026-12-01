@@ -1,0 +1,1 @@
+GitHub deposuna server.js ve package.json yükle. Render Web Service: Node, npm install, npm start, Free. HTTPS adresini oyundaki sunucu alanına gir. Bu prototip istemci verilerini iletir; sunucu tarafında savaş doğrulaması yoktur.
